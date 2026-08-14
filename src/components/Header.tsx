@@ -148,7 +148,7 @@ export const Header: React.FC<HeaderProps> = ({
               >
                 <span className="text-base sm:text-lg leading-none">{userProfile.avatarEmoji || '⚽'}</span>
                 <span className="hidden lg:inline text-xs font-black uppercase tracking-wider text-[#003870] max-w-[80px] truncate">
-                  {userProfile.displayName.split(' ')[0]}
+                  {(userProfile.displayName || 'Coleccionista').split(' ')[0]}
                 </span>
               </button>
             )}
